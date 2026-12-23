@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF050A08</color>
+    <color name="emerald_accent">#FF12E86B</color>
+    <color name="glass_stroke">#44FFFFFF</color>
+    <color name="text_primary">#FFF4FAFF</color>
+    <color name="text_secondary">#B8D6E4DD</color>
+</resources>

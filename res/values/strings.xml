@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="settings_title">Liquid Glass Settings</string>
+    <string name="search_hint">Search all apps…</string>
+</resources>
