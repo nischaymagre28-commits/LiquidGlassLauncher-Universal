@@ -2,7 +2,7 @@
 
 A lightweight, ultra-glossy **Liquid Glass** Android Home Launcher featuring dark obsidian & jewel glass orb icons, per-app animated color glow halos, 3D depth parallax wallpapers, a live frosted glass depth clock, and water-drop touch & scroll transitions — **with NO app drawer** (all system and downloaded apps live directly on the home screen).
 
-**[Download Latest APK (`LiquidGlassLauncher-Universal.apk` — 670 KB)](https://github.com/nischaymagre28-commits/LiquidGlassLauncher-Universal/releases/latest)**
+**[Download Latest APK (`LiquidGlassLauncher-Universal.apk` — 670 KB)](https://github.com/nischaymagre28-commits/LiquidGlassLauncher-Universal/raw/main/releases/LiquidGlassLauncher-Universal.apk)** · [Release Notes (`v1.0.0`)](https://github.com/nischaymagre28-commits/LiquidGlassLauncher-Universal/releases/tag/v1.0.0)
 
 ![Liquid Glass Launcher Preview](docs/preview.png)
 
@@ -43,6 +43,6 @@ chmod +x build.sh
 The script automatically compiles resources with `aapt2`, compiles Java sources, runs `d8`, aligns with `zipalign`, generates a local signing keystore if missing (`release.keystore` — ignored by git), signs with `apksigner`, and outputs `out/LiquidGlassLauncher-Universal.apk`.
 
 ## Installation
-1. Download `LiquidGlassLauncher-Universal.apk` from the [**Releases page**](https://github.com/nischaymagre28-commits/LiquidGlassLauncher-Universal/releases/latest).
+1. Download `LiquidGlassLauncher-Universal.apk` directly from [**here (`releases/LiquidGlassLauncher-Universal.apk`)**](https://github.com/nischaymagre28-commits/LiquidGlassLauncher-Universal/raw/main/releases/LiquidGlassLauncher-Universal.apk).
 2. Install the APK on your Android phone (allow *Install unknown apps* if prompted).
 3. Open **Liquid Glass**, tap **⚙ Settings → Set as Default Launcher**, and select **Liquid Glass**.
